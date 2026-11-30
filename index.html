@@ -12,13 +12,13 @@
         </header> -->
     <section class="hero-section title-format">
       <div>
-        <h1 style="font-size: 48px;">Karate</h1>
-        <p style="font-size: 24px;">Cuerpo, mente y espíritu</p>
+        <h1 style="font-size: 48px">Karate</h1>
+        <p style="font-size: 24px">Cuerpo, mente y espíritu</p>
       </div>
     </section>
     <section class="screen-section feature-section">
       <div class="feature">
-        <img class="img-std" src="./img/karate_kihon.jpg">
+        <img class="img-std" src="./img/karate_kihon.jpg" />
         <div class="card">
           <strong>Kihon</strong><br />
           Esto es el fundamento del karate. Comprende todas las técnicas del
@@ -27,32 +27,119 @@
         </div>
       </div>
       <div class="feature">
-        <img class="img-std" src="./img/karate_sochin.jpg">
-        <div class="card"><strong>Kata</strong></div>
+        <img class="img-std" src="./img/karate_sochin.jpg" />
+        <div class="card">
+          <strong>Kata</strong><br />
+          Conjunto de movimientos que cada uno termina en una posición estática.
+          Difieren en todos los estilos, aunque entre algunos se comparten
+          varios adaptados. Esta diversidad es lo que da forma a las
+          caracterísitcas de cada estilo.
+        </div>
       </div>
       <div class="feature">
-        <img class="img-std" src="./img/karate_kumite.jpg">
-        <div class="card"><strong>Kumite</strong></div>
+        <img class="img-std" src="./img/karate_kumite.jpg" />
+        <div class="card">
+          <strong>Kumite</strong><br />
+          Se traduce literalmente como combate, consistiendo en un intercambio
+          de técnicas puntuado. Aquí la posición y movimientos de brazo y pierna
+          son fluidos, ganando el combate el que obtenga más puntos que el
+          rival.
+        </div>
       </div>
       <div class="feature">
-        <img class="img-std" src="./img/karate_shotokan.jpg">
-        <div class="card"><strong>Shotokan</strong></div>
+        <img class="img-std" src="./img/karate_shotokan.jpg" />
+        <div class="card">
+          <strong>Shotokan</strong><br />
+          Estilo más predominante en el karate. Sus fundamentos son posiciones
+          fijas y estables, favoreciendo mucho la potencia de los golpes. Su
+          aspecto más importante es el peso del "kime", la liberación de la
+          energía mediante un golpe.
+        </div>
       </div>
       <div class="feature">
-        <img class="img-std" src="./img/karate_genseiryu.jpg">
-        <div class="card"><strong>Gensei-Ryu</strong></div>
+        <img class="img-std" src="./img/karate_shitoryu.gif" />
+        <div class="card">
+          <strong>Shito-Ryu</strong><br />
+          Estilo con una filosofía inversa a Shotokan. También es uno de los más
+          relevantes en competición. Sus pilares a la hora de ejecutar los katas
+          son movimientos más fluidos y rápidos, que se suele traducir en katas
+          visualmente más espectaculares, pero con menos potencia que el estilo
+          Shotokan.
+        </div>
       </div>
       <div class="feature">
-        <img class="img-std" src="./img/karate_shitoryu.gif">
-        <div class="card"><strong>Shito-Ryu</strong></div>
+        <img class="img-std" src="./img/karate_genseiryu.jpg" />
+        <div class="card">
+          <strong>Gensei-Ryu</strong><br />
+          Estilo que yo entreno, minoritario por su historia. El propio creador
+          del estilo lo abandonó para crear otro arte marcial, el Taido.
+          Inspirado por las peculiaridades de su estilo, como los cambios de
+          altura, decidió que se alejaba mucho del karate convencional y fundó
+          un nuevo arte marcial.
+        </div>
       </div>
     </section>
     <section class="screen-section footer-section">
       <div class="image-section">
-        <img src="./img/logoKarateScoring.png" style="width: 100%; height: 100%;">
+        <img
+          src="./img/logoKarateScoring.png"
+          style="width: 100%; height: 100%"
+        />
       </div>
-      <div class="form-section">a</div>
-      <div class="contact-section">b</div>
+      <div id="form" class="form-section">
+        <form method="POST">
+          <h2>Request an Account</h2>
+
+          <div class="field">
+            <label for="name">Nombre y apellidos</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+
+          <div class="field">
+            <label for="email">Dirección Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+
+          <div class="field">
+            <label for="reason">Reason for Account (Optional)</label>
+            <textarea id="reason" name="reason" rows="3"></textarea>
+          </div>
+
+          <div class="checkbox-field">
+            <input
+              type="checkbox"
+              id="newsletter"
+              name="newsletter"
+              value="yes"
+            />
+            <label for="newsletter"
+              >I agree to receive news and updates via email.</label
+            >
+          </div>
+
+          <button type="submit">Submit Request</button>
+        </form>
+      </div>
+      <div class="contact-section">
+        <label
+          style="
+            margin-right: auto;
+            margin-left: 20px;
+            font-size: larger;
+            color: white;
+          "
+          >Contactos</label
+        >
+        <a href="https://x.com">
+          <img src="./img/twitter_logo.png" style="height: 40px; width: 40px" />
+        </a>
+        <a href="https://facebook.com">
+          <img
+            src="./img/facebook_logo.png"
+            style="height: 45px; width: 60px"
+          />
+        </a>
+      </div>
     </section>
   </body>
 </html>

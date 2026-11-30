@@ -1,93 +1,78 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>3-Column Grid Layout</title>
-    <style>
-      * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
+<head>
+  <meta charset="UTF-8">
+  <title>Account Request Form</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
 
-      .page-container {
-        display: flex;
-        flex-direction: column;
-        width: 100%;
-      }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      width: 100%;
+      max-width: 350px;
+      padding: 1.5rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
 
-      .screen-section {
-        min-height: 100dvh;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 2rem;
-        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
-      }
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
 
-      .content-wrapper {
-        width: 100%;
-        max-width: 1200px;
-      }
+    .checkbox-field {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
 
-      .grid-layout {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 2rem;
-      }
+    input, textarea, button {
+      padding: 0.5rem;
+      font: inherit;
+    }
 
-      .sticky-header {
-  position: sticky;
-  top: 0;
-}
+    button {
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
 
-      .card {
-        width: 100%;
-    max-width: 400px;
-    padding: 2rem;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    background-color: #f4f4f4;
-    text-align: center;
-      }
+  <form action="/submit-request" method="POST">
+    <h2>Request an Account</h2>
 
-      @media (max-width: 768px) {
-        .grid-layout {
-          grid-template-columns: 1fr;
-        }
+    <div class="field">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+    </div>
 
-        .screen-section {
-          padding: 4rem 1.5rem;
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <header class="sticky-header">
-      <h1>Responsive Screens</h1>
-    </header>
-    <section class="screen-section hero-section">
-      <div class="content-wrapper">
-        <h1>Screen One: Hero</h1>
-        <p>
-          This fills the viewport initially on desktop and adapts on mobile.
-        </p>
-      </div>
-    </section>
+    <div class="field">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required>
+    </div>
 
-    <section class="screen-section feature-section">
-      <div class="content-wrapper grid-layout">
-        <div class="card">Feature A</div>
-        <div class="card">Feature B</div>
-      </div>
-    </section>
+    <div class="field">
+      <label for="reason">Reason for Account (Optional)</label>
+      <textarea id="reason" name="reason" rows="3"></textarea>
+    </div>
 
-    <section class="screen-section footer-section">
-      <div class="content-wrapper">
-        <h2>Screen Three: Conclusion</h2>
-        <button>Get Started</button>
-      </div>
-    </section>
-  </body>
+    <div class="checkbox-field">
+      <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+      <label for="newsletter">I agree to receive news and updates via email.</label>
+    </div>
+
+    <button type="submit">Submit Request</button>
+  </form>
+
+</body>
 </html>
